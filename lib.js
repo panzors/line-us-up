@@ -6,6 +6,8 @@ export const dayOf = s => s.day || s.start.slice(0, 10);
 export const setKey = s => dayOf(s) + ' ' + s.artist;
 
 // Gives every set its key as `id`; refuses lineups where an artist is listed twice on the same day.
+// `displayName` (optional) is shown instead of `artist` everywhere, while the key stays on `artist`,
+// so fixing a name's spelling or case later doesn't lose anyone's stars.
 // Sets with no `day` that start before the lineup's `dayEndsAt` (e.g. "01:00") count as the night before.
 export function withKeys(lineup) {
   const seen = {};
@@ -14,6 +16,7 @@ export function withKeys(lineup) {
     s.id = setKey(s);
     if (seen[s.id]) throw new Error(`"${s.artist}" and "${seen[s.id]}" both get key ${s.id}; rename one (e.g. add "(closing set)")`);
     seen[s.id] = s.artist;
+    if (s.displayName) s.artist = s.displayName;
   }
   return lineup;
 }

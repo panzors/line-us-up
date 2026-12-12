@@ -727,6 +727,7 @@
     },
     {
       "artist": "Bazerx",
+      "displayName": "BAZERX",
       "stage": "Boombox Stage",
       "start": "2026-12-18T18:30:00+07:00",
       "end": "2026-12-18T19:30:00+07:00",
@@ -873,6 +874,7 @@
     },
     {
       "artist": "L33",
+      "displayName": "l33",
       "stage": "Boombox Stage",
       "start": "2026-12-18T21:30:00+07:00",
       "end": "2026-12-18T22:30:00+07:00",
@@ -913,6 +915,7 @@
     },
     {
       "artist": "Siren",
+      "displayName": "Siren (TH)",
       "stage": "Boombox Stage",
       "start": "2026-12-18T22:30:00+07:00",
       "end": "2026-12-18T23:30:00+07:00",
@@ -984,6 +987,7 @@
     },
     {
       "artist": "Lee:on",
+      "displayName": "LEE:ON",
       "stage": "Boombox Stage",
       "start": "2026-12-19T16:00:00+07:00",
       "end": "2026-12-19T17:10:00+07:00",
@@ -1005,6 +1009,7 @@
     },
     {
       "artist": "Noon",
+      "displayName": "NOON",
       "stage": "Neon Garden",
       "start": "2026-12-19T16:00:00+07:00",
       "end": "2026-12-19T17:15:00+07:00",
@@ -1162,6 +1167,7 @@
     },
     {
       "artist": "Elsss",
+      "displayName": "ELSSS",
       "stage": "Boombox Stage",
       "start": "2026-12-19T19:55:00+07:00",
       "end": "2026-12-19T20:50:00+07:00",
@@ -1378,7 +1384,8 @@
       "day": "2026-12-20"
     },
     {
-      "artist": "Mr. Sour B2B Sacha Muki",
+      "artist": "Mr. Sour B2B Sachi Moki",
+      "displayName": "Mr. Sour B2B Sacha Muki",
       "stage": "Neon Garden",
       "start": "2026-12-20T16:00:00+07:00",
       "end": "2026-12-20T17:15:00+07:00",
@@ -1557,6 +1564,7 @@
     },
     {
       "artist": "Yao",
+      "displayName": "YAO",
       "stage": "Boombox Stage",
       "start": "2026-12-20T20:30:00+07:00",
       "end": "2026-12-20T21:30:00+07:00",

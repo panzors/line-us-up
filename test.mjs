@@ -105,6 +105,11 @@ const decNoDay = JSON.parse(readFileSync('lineups/edc-thailand-2026-dec.json', '
 const decDays = decNoDay.sets.map(s => s.day);
 decNoDay.sets.forEach(s => delete s.day);
 assert.deepEqual(withKeys(decNoDay).sets.map(s => s.day), decDays); // dayEndsAt keeps after-midnight sets on their night
+// displayName is shown but the key stays on artist, so stars survive a spelling fix
+const dn = withKeys({ sets: [{ artist: 'Sachi Moki', displayName: 'Sacha Muki', day: '2026-12-20' }] }).sets[0];
+assert.equal(dn.id, '2026-12-20 Sachi Moki');
+assert.equal(dn.artist, 'Sacha Muki');
+assert.ok(dec.sets.some(s => s.id === '2026-12-20 Mr. Sour B2B Sachi Moki' && s.artist === 'Mr. Sour B2B Sacha Muki'));
 console.log('ok');
 
 // artist links: case/accent-insensitive, B2B sets merge both artists
