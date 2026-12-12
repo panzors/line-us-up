@@ -100,7 +100,11 @@ for (const s of lineup.sets) {
   assert.ok(!s.start || new Date(s.start) < new Date(s.end), s.id);
 }
 const dec = withKeys(JSON.parse(readFileSync('lineups/edc-thailand-2026-dec.json', 'utf8'))); // keys unique
-assert.ok(dec.sets.every(s => s.artist && /^2026-12-(18|19|20)$/.test(s.day) && !s.start));
+assert.ok(dec.sets.every(s => s.artist && s.stage && /^2026-12-(18|19|20)$/.test(s.day) && new Date(s.start) < new Date(s.end)));
+const decNoDay = JSON.parse(readFileSync('lineups/edc-thailand-2026-dec.json', 'utf8'));
+const decDays = decNoDay.sets.map(s => s.day);
+decNoDay.sets.forEach(s => delete s.day);
+assert.deepEqual(withKeys(decNoDay).sets.map(s => s.day), decDays); // dayEndsAt keeps after-midnight sets on their night
 console.log('ok');
 
 // artist links: case/accent-insensitive, B2B sets merge both artists

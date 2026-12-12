@@ -1,7 +1,8 @@
 {
   "id": "edc-thailand-2026-dec",
   "event": "EDC Thailand 2026 Dec",
-  "notice": "Set times not out yet: star the artists you want to see",
+  "notice": "Set times from thailand.edc.com/en/set-times",
+  "dayEndsAt": "01:00",
   "artists": {
     "Kaskade": {
       "facebook": "https://www.facebook.com/kaskade",
@@ -596,122 +597,147 @@
   },
   "sets": [
     {
-      "artist": "&friends",
-      "day": "2026-12-18",
-      "stage": "Neon Garden",
-      "genres": [
-        "tech house",
-        "house"
-      ]
-    },
-    {
-      "artist": "Above & Beyond",
-      "day": "2026-12-18",
-      "stage": "Kinetic Field",
-      "genres": [
-        "trance",
-        "progressive trance"
-      ]
-    },
-    {
-      "artist": "Adiel B2B Annē",
-      "day": "2026-12-18",
+      "artist": "JWP.",
       "stage": "Bionic Jungle",
-      "genres": [
-        "techno",
-        "hard techno"
-      ]
+      "start": "2026-12-18T16:00:00+07:00",
+      "end": "2026-12-18T17:15:00+07:00",
+      "day": "2026-12-18"
     },
     {
-      "artist": "ALLEYCVT",
-      "day": "2026-12-18",
-      "genres": [
-        "bass house",
-        "dubstep"
-      ]
+      "artist": "B-Set B2B Ex-Dee",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T16:00:00+07:00",
+      "end": "2026-12-18T17:15:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Nghtshift",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-18T16:00:00+07:00",
+      "end": "2026-12-18T17:05:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Hanky",
+      "stage": "Kinetic Field",
+      "start": "2026-12-18T16:00:00+07:00",
+      "end": "2026-12-18T17:09:00+07:00",
+      "day": "2026-12-18"
     },
     {
       "artist": "Ana Rova",
-      "day": "2026-12-18",
-      "stage": "Neon Garden"
+      "stage": "Neon Garden",
+      "start": "2026-12-18T16:00:00+07:00",
+      "end": "2026-12-18T17:15:00+07:00",
+      "day": "2026-12-18"
     },
     {
-      "artist": "Andy C",
-      "day": "2026-12-18",
+      "artist": "Guide",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-18T16:00:00+07:00",
+      "end": "2026-12-18T17:00:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Coop",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-18T17:00:00+07:00",
+      "end": "2026-12-18T18:00:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Kamiko",
       "stage": "Circuit Grounds",
+      "start": "2026-12-18T17:05:00+07:00",
+      "end": "2026-12-18T18:10:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "SABAI",
+      "stage": "Kinetic Field",
+      "start": "2026-12-18T17:09:00+07:00",
+      "end": "2026-12-18T18:09:00+07:00",
+      "day": "2026-12-18",
       "genres": [
-        "drum and bass"
+        "future bass",
+        "melodic bass"
       ]
     },
     {
-      "artist": "ATLiens",
-      "day": "2026-12-18",
-      "stage": "Circuit Grounds",
-      "genres": [
-        "dubstep",
-        "bass music"
-      ]
+      "artist": "Pnny Collective",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-18T17:15:00+07:00",
+      "end": "2026-12-18T18:30:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Sean Fortune",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T17:15:00+07:00",
+      "end": "2026-12-18T18:30:00+07:00",
+      "day": "2026-12-18"
     },
     {
       "artist": "Baggi",
-      "day": "2026-12-18",
       "stage": "Neon Garden",
+      "start": "2026-12-18T17:15:00+07:00",
+      "end": "2026-12-18T18:30:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "tech house"
       ]
     },
     {
-      "artist": "Barbara Lago",
+      "artist": "Jackie Hollander",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-18T18:00:00+07:00",
+      "end": "2026-12-18T19:15:00+07:00",
       "day": "2026-12-18",
-      "stage": "Bionic Jungle",
       "genres": [
-        "techno",
-        "hard techno"
+        "tech house"
       ]
     },
     {
-      "artist": "Basstripper",
-      "day": "2026-12-18",
-      "stage": "Circuit Grounds",
-      "genres": [
-        "drum and bass"
-      ]
-    },
-    {
-      "artist": "CamelPhat",
-      "day": "2026-12-18",
-      "stage": "Neon Garden",
-      "genres": [
-        "tech house",
-        "melodic house"
-      ]
-    },
-    {
-      "artist": "Charlotte de Witte",
-      "day": "2026-12-18",
+      "artist": "Wujackers",
       "stage": "Kinetic Field",
-      "genres": [
-        "techno",
-        "acid techno"
-      ]
-    },
-    {
-      "artist": "Coop",
+      "start": "2026-12-18T18:09:00+07:00",
+      "end": "2026-12-18T19:09:00+07:00",
       "day": "2026-12-18",
-      "stage": "Stereo Bloom"
+      "genres": [
+        "big room",
+        "electro house"
+      ]
     },
     {
       "artist": "Dennett",
-      "day": "2026-12-18",
       "stage": "Circuit Grounds",
+      "start": "2026-12-18T18:10:00+07:00",
+      "end": "2026-12-18T19:10:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "bassline"
       ]
     },
     {
-      "artist": "Dom Dolla",
+      "artist": "PETERBLUE",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-18T18:30:00+07:00",
+      "end": "2026-12-18T20:00:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Bazerx",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T18:30:00+07:00",
+      "end": "2026-12-18T19:30:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "&friends",
+      "stage": "Neon Garden",
+      "start": "2026-12-18T18:30:00+07:00",
+      "end": "2026-12-18T20:00:00+07:00",
       "day": "2026-12-18",
-      "stage": "Kinetic Field",
       "genres": [
         "tech house",
         "house"
@@ -719,345 +745,371 @@
     },
     {
       "artist": "Funk Tribu",
-      "day": "2026-12-18",
       "stage": "Kinetic Field",
+      "start": "2026-12-18T19:09:00+07:00",
+      "end": "2026-12-18T20:09:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "hard techno"
       ]
     },
     {
-      "artist": "Guide",
-      "day": "2026-12-18",
-      "stage": "Stereo Bloom"
-    },
-    {
-      "artist": "Hanky",
-      "day": "2026-12-18",
-      "stage": "Kinetic Field"
-    },
-    {
-      "artist": "Jackie Hollander",
-      "day": "2026-12-18",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "tech house"
-      ]
-    },
-    {
-      "artist": "JWP.",
-      "day": "2026-12-18",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "Kamiko",
-      "day": "2026-12-18",
-      "stage": "Circuit Grounds"
-    },
-    {
-      "artist": "Korolova",
-      "day": "2026-12-18",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "melodic techno",
-        "melodic house"
-      ]
-    },
-    {
-      "artist": "KREAM",
-      "day": "2026-12-18",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "progressive house",
-        "melodic house"
-      ]
-    },
-    {
-      "artist": "Leveltronics (Subtronics B2B Level Up)",
-      "day": "2026-12-18",
+      "artist": "Basstripper",
       "stage": "Circuit Grounds",
+      "start": "2026-12-18T19:10:00+07:00",
+      "end": "2026-12-18T20:10:00+07:00",
+      "day": "2026-12-18",
       "genres": [
-        "dubstep",
-        "riddim"
-      ]
-    },
-    {
-      "artist": "Nghtshift",
-      "day": "2026-12-18",
-      "stage": "Circuit Grounds"
-    },
-    {
-      "artist": "Noise Mafia B2B Afem Syko",
-      "day": "2026-12-18",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "Odd Mob",
-      "day": "2026-12-18",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "tech house"
+        "drum and bass"
       ]
     },
     {
       "artist": "OMNOM",
-      "day": "2026-12-18",
       "stage": "Stereo Bloom",
+      "start": "2026-12-18T19:15:00+07:00",
+      "end": "2026-12-18T20:30:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "tech house",
         "bass house"
       ]
     },
     {
-      "artist": "PETERBLUE",
-      "day": "2026-12-18",
-      "stage": "Bionic Jungle"
+      "artist": "HI3ND",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T19:30:00+07:00",
+      "end": "2026-12-18T20:30:00+07:00",
+      "day": "2026-12-18"
     },
     {
-      "artist": "Pnny Collective",
+      "artist": "Barbara Lago",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-18T20:00:00+07:00",
+      "end": "2026-12-18T21:30:00+07:00",
       "day": "2026-12-18",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "SABAI",
-      "day": "2026-12-18",
-      "stage": "Kinetic Field",
       "genres": [
-        "future bass",
-        "melodic bass"
-      ]
-    },
-    {
-      "artist": "Vintage Culture",
-      "day": "2026-12-18",
-      "stage": "Neon Garden",
-      "genres": [
-        "house",
-        "brazilian bass"
+        "techno",
+        "hard techno"
       ]
     },
     {
       "artist": "WhoMadeWho (Hybrid DJ Set)",
-      "day": "2026-12-18",
       "stage": "Neon Garden",
+      "start": "2026-12-18T20:00:00+07:00",
+      "end": "2026-12-18T21:30:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "indie dance",
         "melodic house"
       ]
     },
     {
-      "artist": "Wujackers",
-      "day": "2026-12-18",
+      "artist": "Above & Beyond",
       "stage": "Kinetic Field",
-      "genres": [
-        "big room",
-        "electro house"
-      ]
-    },
-    {
-      "artist": "Afem Syko B2B Funk Tribu",
-      "day": "2026-12-19",
-      "stage": "Neon Garden",
-      "genres": [
-        "hard techno"
-      ]
-    },
-    {
-      "artist": "Alex Wann",
-      "day": "2026-12-19",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "ALPHA 9",
-      "day": "2026-12-19",
-      "stage": "Stereo Bloom",
+      "start": "2026-12-18T20:09:00+07:00",
+      "end": "2026-12-18T21:24:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "trance",
         "progressive trance"
       ]
     },
     {
-      "artist": "Am Not Joy",
-      "day": "2026-12-19",
-      "stage": "Kinetic Field"
-    },
-    {
-      "artist": "Andrew Rayel",
-      "day": "2026-12-19",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "trance"
-      ]
-    },
-    {
-      "artist": "ChaseWest",
-      "day": "2026-12-19",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "Daxson",
-      "day": "2026-12-19",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "trance"
-      ]
-    },
-    {
-      "artist": "Ekanan",
-      "day": "2026-12-19",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "Giuseppe Ottaviani",
-      "day": "2026-12-19",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "trance"
-      ]
-    },
-    {
-      "artist": "GUDFELLA",
-      "day": "2026-12-19",
-      "stage": "Bionic Jungle",
-      "genres": [
-        "tech house"
-      ]
-    },
-    {
-      "artist": "Hannah Laing",
-      "day": "2026-12-19",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "hard house",
-        "techno"
-      ]
-    },
-    {
-      "artist": "horsegiirL",
-      "day": "2026-12-19",
-      "stage": "Neon Garden",
-      "genres": [
-        "hard house",
-        "hard techno"
-      ]
-    },
-    {
-      "artist": "I Hate Models",
-      "day": "2026-12-19",
+      "artist": "Peekaboo",
       "stage": "Circuit Grounds",
+      "start": "2026-12-18T20:10:00+07:00",
+      "end": "2026-12-18T21:10:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Baiyia",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T20:30:00+07:00",
+      "end": "2026-12-18T21:30:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "KREAM",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-18T20:30:00+07:00",
+      "end": "2026-12-18T21:45:00+07:00",
+      "day": "2026-12-18",
       "genres": [
-        "hard techno"
+        "progressive house",
+        "melodic house"
       ]
     },
     {
-      "artist": "Jaidee",
-      "day": "2026-12-19",
-      "stage": "Circuit Grounds"
-    },
-    {
-      "artist": "James Hype",
-      "day": "2026-12-19",
-      "stage": "Kinetic Field",
-      "genres": [
-        "house",
-        "tech house"
-      ]
-    },
-    {
-      "artist": "Kaku",
-      "day": "2026-12-19",
-      "stage": "Circuit Grounds"
-    },
-    {
-      "artist": "Kanine B2B Sota",
-      "day": "2026-12-19",
+      "artist": "Andy C",
       "stage": "Circuit Grounds",
+      "start": "2026-12-18T21:10:00+07:00",
+      "end": "2026-12-18T22:10:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "drum and bass"
       ]
     },
     {
-      "artist": "Kaskade",
-      "day": "2026-12-19",
+      "artist": "Dom Dolla",
       "stage": "Kinetic Field",
+      "start": "2026-12-18T21:24:00+07:00",
+      "end": "2026-12-18T22:54:00+07:00",
+      "day": "2026-12-18",
+      "genres": [
+        "tech house",
+        "house"
+      ]
+    },
+    {
+      "artist": "Adiel B2B Annē",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-18T21:30:00+07:00",
+      "end": "2026-12-18T23:00:00+07:00",
+      "day": "2026-12-18",
+      "genres": [
+        "techno",
+        "hard techno"
+      ]
+    },
+    {
+      "artist": "L33",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T21:30:00+07:00",
+      "end": "2026-12-18T22:30:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "CamelPhat",
+      "stage": "Neon Garden",
+      "start": "2026-12-18T21:30:00+07:00",
+      "end": "2026-12-18T23:00:00+07:00",
+      "day": "2026-12-18",
+      "genres": [
+        "tech house",
+        "melodic house"
+      ]
+    },
+    {
+      "artist": "Korolova",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-18T21:45:00+07:00",
+      "end": "2026-12-18T23:00:00+07:00",
+      "day": "2026-12-18",
+      "genres": [
+        "melodic techno",
+        "melodic house"
+      ]
+    },
+    {
+      "artist": "ATLiens",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-18T22:10:00+07:00",
+      "end": "2026-12-18T23:10:00+07:00",
+      "day": "2026-12-18",
+      "genres": [
+        "dubstep",
+        "bass music"
+      ]
+    },
+    {
+      "artist": "Siren",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T22:30:00+07:00",
+      "end": "2026-12-18T23:30:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Noise Mafia B2B Afem Syko",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-18T23:00:00+07:00",
+      "end": "2026-12-19T00:30:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Charlotte de Witte",
+      "stage": "Kinetic Field",
+      "start": "2026-12-18T23:00:00+07:00",
+      "end": "2026-12-19T00:30:00+07:00",
+      "day": "2026-12-18",
+      "genres": [
+        "techno",
+        "acid techno"
+      ]
+    },
+    {
+      "artist": "Vintage Culture",
+      "stage": "Neon Garden",
+      "start": "2026-12-18T23:00:00+07:00",
+      "end": "2026-12-19T00:30:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "house",
-        "progressive house"
+        "brazilian bass"
       ]
     },
     {
-      "artist": "Kikie",
-      "day": "2026-12-19",
-      "stage": "Kinetic Field"
-    },
-    {
-      "artist": "MaRLo",
-      "day": "2026-12-19",
+      "artist": "Odd Mob",
       "stage": "Stereo Bloom",
-      "genres": [
-        "trance"
-      ]
-    },
-    {
-      "artist": "Martin Garrix",
-      "day": "2026-12-19",
-      "stage": "Kinetic Field",
-      "genres": [
-        "edm",
-        "big room",
-        "progressive house"
-      ]
-    },
-    {
-      "artist": "Mau P",
-      "day": "2026-12-19",
-      "stage": "Kinetic Field",
+      "start": "2026-12-18T23:00:00+07:00",
+      "end": "2026-12-19T00:30:00+07:00",
+      "day": "2026-12-18",
       "genres": [
         "tech house"
       ]
     },
     {
-      "artist": "Nakadia",
-      "day": "2026-12-19",
-      "stage": "Neon Garden",
+      "artist": "Leveltronics (Subtronics B2B Level Up)",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-18T23:15:00+07:00",
+      "end": "2026-12-19T00:30:00+07:00",
+      "day": "2026-12-18",
       "genres": [
-        "techno"
+        "dubstep",
+        "riddim"
       ]
     },
     {
-      "artist": "OMRI.",
-      "day": "2026-12-19",
-      "stage": "Bionic Jungle"
+      "artist": "Tini Space",
+      "stage": "Boombox Stage",
+      "start": "2026-12-18T23:30:00+07:00",
+      "end": "2026-12-19T00:30:00+07:00",
+      "day": "2026-12-18"
     },
     {
-      "artist": "Paul van Dyk",
-      "day": "2026-12-19",
+      "artist": "Ekanan",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-19T16:00:00+07:00",
+      "end": "2026-12-19T17:15:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Lee:on",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T16:00:00+07:00",
+      "end": "2026-12-19T17:10:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Jaidee",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T16:00:00+07:00",
+      "end": "2026-12-19T17:00:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Am Not Joy",
+      "stage": "Kinetic Field",
+      "start": "2026-12-19T16:00:00+07:00",
+      "end": "2026-12-19T17:15:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Noon",
+      "stage": "Neon Garden",
+      "start": "2026-12-19T16:00:00+07:00",
+      "end": "2026-12-19T17:15:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Thanac",
       "stage": "Stereo Bloom",
+      "start": "2026-12-19T16:00:00+07:00",
+      "end": "2026-12-19T17:00:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Kaku",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T17:00:00+07:00",
+      "end": "2026-12-19T18:15:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Daxson",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-19T17:00:00+07:00",
+      "end": "2026-12-19T18:00:00+07:00",
+      "day": "2026-12-19",
       "genres": [
         "trance"
       ]
     },
     {
-      "artist": "Rafael",
-      "day": "2026-12-19",
-      "stage": "Bionic Jungle"
+      "artist": "NØ Sense",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T17:10:00+07:00",
+      "end": "2026-12-19T18:05:00+07:00",
+      "day": "2026-12-19"
     },
     {
-      "artist": "Restricted",
+      "artist": "GUDFELLA",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-19T17:15:00+07:00",
+      "end": "2026-12-19T18:30:00+07:00",
       "day": "2026-12-19",
-      "stage": "Circuit Grounds"
+      "genres": [
+        "tech house"
+      ]
     },
     {
-      "artist": "Space 92 x Popof Present: Turbulences",
+      "artist": "Kikie",
+      "stage": "Kinetic Field",
+      "start": "2026-12-19T17:15:00+07:00",
+      "end": "2026-12-19T18:30:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Nakadia",
+      "stage": "Neon Garden",
+      "start": "2026-12-19T17:15:00+07:00",
+      "end": "2026-12-19T18:30:00+07:00",
       "day": "2026-12-19",
-      "stage": "Circuit Grounds",
       "genres": [
         "techno"
       ]
     },
     {
-      "artist": "Subtronics (Sunset Set)",
+      "artist": "ALPHA 9",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-19T18:00:00+07:00",
+      "end": "2026-12-19T19:00:00+07:00",
       "day": "2026-12-19",
+      "genres": [
+        "trance",
+        "progressive trance"
+      ]
+    },
+    {
+      "artist": "Certified",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T18:05:00+07:00",
+      "end": "2026-12-19T19:00:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Taiki Nulight",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T18:15:00+07:00",
+      "end": "2026-12-19T19:15:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "bassline",
+        "uk garage"
+      ]
+    },
+    {
+      "artist": "OMRI.",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-19T18:30:00+07:00",
+      "end": "2026-12-19T20:00:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Subtronics (Sunset Set)",
       "stage": "Kinetic Field",
+      "start": "2026-12-19T18:30:00+07:00",
+      "end": "2026-12-19T19:30:00+07:00",
+      "day": "2026-12-19",
       "genres": [
         "dubstep",
         "riddim"
@@ -1065,251 +1117,571 @@
     },
     {
       "artist": "Supergloss",
-      "day": "2026-12-19",
-      "stage": "Neon Garden"
+      "stage": "Neon Garden",
+      "start": "2026-12-19T18:30:00+07:00",
+      "end": "2026-12-19T20:00:00+07:00",
+      "day": "2026-12-19"
     },
     {
-      "artist": "Taiki Nulight",
+      "artist": "Xulalit",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T19:00:00+07:00",
+      "end": "2026-12-19T19:55:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Giuseppe Ottaviani",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-19T19:00:00+07:00",
+      "end": "2026-12-19T20:00:00+07:00",
       "day": "2026-12-19",
-      "stage": "Circuit Grounds",
       "genres": [
-        "bassline",
-        "uk garage"
+        "trance"
       ]
     },
     {
-      "artist": "Thanac",
+      "artist": "Space 92 x Popof Present: Turbulences",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T19:15:00+07:00",
+      "end": "2026-12-19T20:30:00+07:00",
       "day": "2026-12-19",
-      "stage": "Stereo Bloom"
+      "genres": [
+        "techno"
+      ]
+    },
+    {
+      "artist": "Kaskade",
+      "stage": "Kinetic Field",
+      "start": "2026-12-19T19:35:00+07:00",
+      "end": "2026-12-19T20:39:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "house",
+        "progressive house"
+      ]
+    },
+    {
+      "artist": "Elsss",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T19:55:00+07:00",
+      "end": "2026-12-19T20:50:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Alex Wann",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-19T20:00:00+07:00",
+      "end": "2026-12-19T21:30:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "horsegiirL",
+      "stage": "Neon Garden",
+      "start": "2026-12-19T20:00:00+07:00",
+      "end": "2026-12-19T21:30:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "hard house",
+        "hard techno"
+      ]
+    },
+    {
+      "artist": "Andrew Rayel",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-19T20:00:00+07:00",
+      "end": "2026-12-19T21:00:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "trance"
+      ]
+    },
+    {
+      "artist": "Kanine B2B Sota",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T20:30:00+07:00",
+      "end": "2026-12-19T21:45:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "drum and bass"
+      ]
+    },
+    {
+      "artist": "James Hype",
+      "stage": "Kinetic Field",
+      "start": "2026-12-19T20:39:00+07:00",
+      "end": "2026-12-19T21:39:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "house",
+        "tech house"
+      ]
+    },
+    {
+      "artist": "Fazad",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T20:50:00+07:00",
+      "end": "2026-12-19T21:45:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Paul van Dyk",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-19T21:00:00+07:00",
+      "end": "2026-12-19T22:00:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "trance"
+      ]
+    },
+    {
+      "artist": "Rafael",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-19T21:30:00+07:00",
+      "end": "2026-12-19T22:00:00+07:00",
+      "day": "2026-12-19"
     },
     {
       "artist": "VTSS",
-      "day": "2026-12-19",
       "stage": "Neon Garden",
+      "start": "2026-12-19T21:30:00+07:00",
+      "end": "2026-12-19T23:00:00+07:00",
+      "day": "2026-12-19",
       "genres": [
         "acid techno",
         "techno"
       ]
     },
     {
-      "artist": "Anderex",
-      "day": "2026-12-20",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "hardstyle"
-      ]
-    },
-    {
-      "artist": "Bella Claxton B2B Kyle Starkey",
-      "day": "2026-12-20",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "Bravery",
-      "day": "2026-12-20",
-      "stage": "Kinetic Field"
-    },
-    {
-      "artist": "Carta",
-      "day": "2026-12-20",
+      "artist": "Mau P",
       "stage": "Kinetic Field",
+      "start": "2026-12-19T21:44:00+07:00",
+      "end": "2026-12-19T23:04:00+07:00",
+      "day": "2026-12-19",
       "genres": [
-        "big room",
-        "edm"
+        "tech house"
       ]
     },
     {
-      "artist": "Clara Cuvé",
-      "day": "2026-12-20",
+      "artist": "Lisitsyn",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T21:45:00+07:00",
+      "end": "2026-12-19T22:40:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Restricted",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T21:45:00+07:00",
+      "end": "2026-12-19T23:00:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Hannah Laing",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-19T22:00:00+07:00",
+      "end": "2026-12-19T23:15:00+07:00",
+      "day": "2026-12-19",
+      "genres": [
+        "hard house",
+        "techno"
+      ]
+    },
+    {
+      "artist": "Yann Lawyer",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T22:40:00+07:00",
+      "end": "2026-12-19T23:35:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "ChaseWest",
       "stage": "Bionic Jungle",
+      "start": "2026-12-19T23:00:00+07:00",
+      "end": "2026-12-20T00:30:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "I Hate Models",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T23:00:00+07:00",
+      "end": "2026-12-20T00:30:00+07:00",
+      "day": "2026-12-19",
       "genres": [
         "hard techno"
       ]
     },
     {
-      "artist": "Coone",
-      "day": "2026-12-20",
-      "stage": "Stereo Bloom",
+      "artist": "Afem Syko B2B Funk Tribu",
+      "stage": "Neon Garden",
+      "start": "2026-12-19T23:00:00+07:00",
+      "end": "2026-12-20T00:30:00+07:00",
+      "day": "2026-12-19",
       "genres": [
-        "hardstyle"
+        "hard techno"
       ]
     },
     {
-      "artist": "Da Tweekaz",
-      "day": "2026-12-20",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "hardstyle"
-      ]
-    },
-    {
-      "artist": "Darren Styles",
-      "day": "2026-12-20",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "hardcore"
-      ]
-    },
-    {
-      "artist": "Dean Turnley",
-      "day": "2026-12-20",
-      "stage": "Neon Garden"
-    },
-    {
-      "artist": "DJ Snake",
-      "day": "2026-12-20",
+      "artist": "Martin Garrix",
       "stage": "Kinetic Field",
+      "start": "2026-12-19T23:10:00+07:00",
+      "end": "2026-12-20T00:30:00+07:00",
+      "day": "2026-12-19",
       "genres": [
         "edm",
-        "moombahton"
-      ]
-    },
-    {
-      "artist": "FIFI",
-      "day": "2026-12-20",
-      "stage": "Neon Garden"
-    },
-    {
-      "artist": "Genji",
-      "day": "2026-12-20",
-      "stage": "Bionic Jungle"
-    },
-    {
-      "artist": "Green Velvet B2B Steve Angello",
-      "day": "2026-12-20",
-      "stage": "Kinetic Field",
-      "genres": [
-        "tech house",
+        "big room",
         "progressive house"
       ]
     },
     {
-      "artist": "Hamdi",
-      "day": "2026-12-20",
-      "stage": "Circuit Grounds",
-      "genres": [
-        "dubstep",
-        "bass music"
-      ]
-    },
-    {
-      "artist": "Jamie Jones",
-      "day": "2026-12-20",
-      "stage": "Neon Garden",
-      "genres": [
-        "tech house"
-      ]
-    },
-    {
-      "artist": "Lil Texas",
-      "day": "2026-12-20",
+      "artist": "MaRLo",
       "stage": "Stereo Bloom",
+      "start": "2026-12-19T23:15:00+07:00",
+      "end": "2026-12-20T00:30:00+07:00",
+      "day": "2026-12-19",
       "genres": [
-        "hardcore"
+        "trance"
       ]
     },
     {
-      "artist": "Loco Dice",
-      "day": "2026-12-20",
-      "stage": "Neon Garden",
-      "genres": [
-        "tech house",
-        "minimal techno"
-      ]
+      "artist": "Sam Linden",
+      "stage": "Boombox Stage",
+      "start": "2026-12-19T23:35:00+07:00",
+      "end": "2026-12-20T00:30:00+07:00",
+      "day": "2026-12-19"
     },
     {
-      "artist": "Max Styler",
-      "day": "2026-12-20",
+      "artist": "Oxyboy",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-20T16:00:00+07:00",
+      "end": "2026-12-20T17:15:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Sweetheatt",
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T16:00:00+07:00",
+      "end": "2026-12-20T17:15:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "SundaySundae",
       "stage": "Circuit Grounds",
-      "genres": [
-        "bass house",
-        "tech house"
-      ]
+      "start": "2026-12-20T16:00:00+07:00",
+      "end": "2026-12-20T17:00:00+07:00",
+      "day": "2026-12-20"
     },
     {
-      "artist": "Miss Monique",
-      "day": "2026-12-20",
+      "artist": "Bravery",
       "stage": "Kinetic Field",
-      "genres": [
-        "progressive house",
-        "melodic techno"
-      ]
+      "start": "2026-12-20T16:00:00+07:00",
+      "end": "2026-12-20T17:10:00+07:00",
+      "day": "2026-12-20"
     },
     {
-      "artist": "Mr. Sour B2B Sachi Moki",
-      "day": "2026-12-20",
-      "stage": "Neon Garden"
-    },
-    {
-      "artist": "Omar+",
-      "day": "2026-12-20",
+      "artist": "Mr. Sour B2B Sacha Muki",
       "stage": "Neon Garden",
-      "genres": [
-        "house"
-      ]
+      "start": "2026-12-20T16:00:00+07:00",
+      "end": "2026-12-20T17:15:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Sihk",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-20T16:00:00+07:00",
+      "end": "2026-12-20T17:15:00+07:00",
+      "day": "2026-12-20"
     },
     {
       "artist": "Osmosis Jones",
-      "day": "2026-12-20",
       "stage": "Circuit Grounds",
+      "start": "2026-12-20T17:00:00+07:00",
+      "end": "2026-12-20T18:15:00+07:00",
+      "day": "2026-12-20",
       "genres": [
         "bassline",
         "house"
       ]
     },
     {
-      "artist": "Oxyboy",
-      "day": "2026-12-20",
-      "stage": "Bionic Jungle"
+      "artist": "Juntaro",
+      "stage": "Kinetic Field",
+      "start": "2026-12-20T17:10:00+07:00",
+      "end": "2026-12-20T18:24:00+07:00",
+      "day": "2026-12-20"
     },
     {
-      "artist": "Quest",
+      "artist": "Genji",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-20T17:15:00+07:00",
+      "end": "2026-12-20T18:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Nobiblack",
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T17:15:00+07:00",
+      "end": "2026-12-20T18:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "FIFI",
+      "stage": "Neon Garden",
+      "start": "2026-12-20T17:15:00+07:00",
+      "end": "2026-12-20T18:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Anderex",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-20T17:15:00+07:00",
+      "end": "2026-12-20T18:30:00+07:00",
       "day": "2026-12-20",
-      "stage": "Bionic Jungle"
+      "genres": [
+        "hardstyle"
+      ]
     },
     {
       "artist": "RØZ",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-20T18:15:00+07:00",
+      "end": "2026-12-20T19:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Carta",
+      "stage": "Kinetic Field",
+      "start": "2026-12-20T18:24:00+07:00",
+      "end": "2026-12-20T19:24:00+07:00",
       "day": "2026-12-20",
-      "stage": "Circuit Grounds"
+      "genres": [
+        "big room",
+        "edm"
+      ]
+    },
+    {
+      "artist": "Bella Claxton B2B Kyle Starkey",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-20T18:30:00+07:00",
+      "end": "2026-12-20T20:00:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Jojoh",
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T18:30:00+07:00",
+      "end": "2026-12-20T19:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Dean Turnley",
+      "stage": "Neon Garden",
+      "start": "2026-12-20T18:30:00+07:00",
+      "end": "2026-12-20T20:00:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Coone",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-20T18:30:00+07:00",
+      "end": "2026-12-20T19:30:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "hardstyle"
+      ]
+    },
+    {
+      "artist": "Miss Monique",
+      "stage": "Kinetic Field",
+      "start": "2026-12-20T19:24:00+07:00",
+      "end": "2026-12-20T20:24:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "progressive house",
+        "melodic techno"
+      ]
+    },
+    {
+      "artist": "Karlie",
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T19:30:00+07:00",
+      "end": "2026-12-20T20:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Hamdi",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-20T19:30:00+07:00",
+      "end": "2026-12-20T20:45:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "dubstep",
+        "bass music"
+      ]
     },
     {
       "artist": "Showtek Hardstyle Set",
-      "day": "2026-12-20",
       "stage": "Stereo Bloom",
+      "start": "2026-12-20T19:30:00+07:00",
+      "end": "2026-12-20T20:30:00+07:00",
+      "day": "2026-12-20",
       "genres": [
         "hardstyle"
       ]
     },
     {
-      "artist": "Sickmode",
-      "day": "2026-12-20",
-      "stage": "Stereo Bloom",
-      "genres": [
-        "hardstyle"
-      ]
+      "artist": "Quest",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-20T20:00:00+07:00",
+      "end": "2026-12-20T21:30:00+07:00",
+      "day": "2026-12-20"
     },
     {
-      "artist": "Sihk",
+      "artist": "Omar+",
+      "stage": "Neon Garden",
+      "start": "2026-12-20T20:00:00+07:00",
+      "end": "2026-12-20T21:30:00+07:00",
       "day": "2026-12-20",
-      "stage": "Stereo Bloom"
-    },
-    {
-      "artist": "Sofi Tukker",
-      "day": "2026-12-20",
-      "stage": "Circuit Grounds",
       "genres": [
         "house"
       ]
     },
     {
-      "artist": "SundaySundae",
+      "artist": "Worship",
+      "stage": "Kinetic Field",
+      "start": "2026-12-20T20:24:00+07:00",
+      "end": "2026-12-20T21:39:00+07:00",
       "day": "2026-12-20",
-      "stage": "Circuit Grounds"
+      "genres": [
+        "drum and bass"
+      ]
+    },
+    {
+      "artist": "Yao",
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T20:30:00+07:00",
+      "end": "2026-12-20T21:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Darren Styles",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-20T20:30:00+07:00",
+      "end": "2026-12-20T21:30:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "hardcore"
+      ]
+    },
+    {
+      "artist": "Sofi Tukker",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-20T20:45:00+07:00",
+      "end": "2026-12-20T22:00:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "house"
+      ]
+    },
+    {
+      "artist": "Noise Mafia B2B Supergloss",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-20T21:30:00+07:00",
+      "end": "2026-12-20T22:00:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Thanawisut Yotmek",
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T21:30:00+07:00",
+      "end": "2026-12-20T22:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Loco Dice",
+      "stage": "Neon Garden",
+      "start": "2026-12-20T21:30:00+07:00",
+      "end": "2026-12-20T23:00:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "tech house",
+        "minimal techno"
+      ]
+    },
+    {
+      "artist": "Sickmode",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-20T21:30:00+07:00",
+      "end": "2026-12-20T22:30:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "hardstyle"
+      ]
+    },
+    {
+      "artist": "Green Velvet B2B Steve Angello",
+      "stage": "Kinetic Field",
+      "start": "2026-12-20T21:39:00+07:00",
+      "end": "2026-12-20T23:09:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "tech house",
+        "progressive house"
+      ]
+    },
+    {
+      "artist": "Max Styler",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-20T22:00:00+07:00",
+      "end": "2026-12-20T23:15:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "bass house",
+        "tech house"
+      ]
+    },
+    {
+      "artist": "Anti Headliner",
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T22:30:00+07:00",
+      "end": "2026-12-20T23:30:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Da Tweekaz",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-20T22:30:00+07:00",
+      "end": "2026-12-20T23:30:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "hardstyle"
+      ]
+    },
+    {
+      "artist": "Clara Cuvé",
+      "stage": "Bionic Jungle",
+      "start": "2026-12-20T23:00:00+07:00",
+      "end": "2026-12-21T00:30:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "hard techno"
+      ]
+    },
+    {
+      "artist": "Jamie Jones",
+      "stage": "Neon Garden",
+      "start": "2026-12-20T23:00:00+07:00",
+      "end": "2026-12-21T00:30:00+07:00",
+      "day": "2026-12-20",
+      "genres": [
+        "tech house"
+      ]
     },
     {
       "artist": "Tiësto",
-      "day": "2026-12-20",
       "stage": "Circuit Grounds",
+      "start": "2026-12-20T23:15:00+07:00",
+      "end": "2026-12-21T00:30:00+07:00",
+      "day": "2026-12-20",
       "genres": [
         "edm",
         "trance",
@@ -1318,155 +1690,32 @@
       ]
     },
     {
-      "artist": "Worship",
-      "day": "2026-12-20",
+      "artist": "DJ Snake",
       "stage": "Kinetic Field",
+      "start": "2026-12-20T23:15:00+07:00",
+      "end": "2026-12-21T00:30:00+07:00",
+      "day": "2026-12-20",
       "genres": [
-        "drum and bass"
+        "edm",
+        "moombahton"
       ]
-    },
-    {
-      "artist": "Yanamaste",
-      "day": "2026-12-20",
-      "stage": "Bionic Jungle",
-      "genres": [
-        "hard techno"
-      ]
-    },
-    {
-      "artist": "Juntaro",
-      "day": "2026-12-20",
-      "stage": "Kinetic Field"
-    },
-    {
-      "artist": "Peekaboo",
-      "day": "2026-12-18",
-      "stage": "Circuit Grounds"
-    },
-    {
-      "artist": "Noon",
-      "day": "2026-12-19",
-      "stage": "Neon Garden"
-    },
-    {
-      "artist": "Baiyia",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Bazerx",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "B-Set B2B Ex-Dee",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "HI3ND",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "L33",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Sean Fortune",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Siren",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Tini Space",
-      "day": "2026-12-18",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Certified",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Elsss",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Fazad",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Lee:on",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "NØ Sense",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Sam Linden",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Xulalit",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Yann Lawyer",
-      "day": "2026-12-19",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Anti Headliner",
-      "day": "2026-12-20",
-      "stage": "Boombox Stage"
     },
     {
       "artist": "Brenda",
-      "day": "2026-12-20",
-      "stage": "Boombox Stage"
+      "stage": "Boombox Stage",
+      "start": "2026-12-20T23:30:00+07:00",
+      "end": "2026-12-21T00:30:00+07:00",
+      "day": "2026-12-20"
     },
     {
-      "artist": "Jojoh",
+      "artist": "Lil Texas",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-20T23:30:00+07:00",
+      "end": "2026-12-21T00:30:00+07:00",
       "day": "2026-12-20",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Karlie",
-      "day": "2026-12-20",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Nobiblack",
-      "day": "2026-12-20",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Sweetheatt",
-      "day": "2026-12-20",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Thanawisut Yotmek",
-      "day": "2026-12-20",
-      "stage": "Boombox Stage"
-    },
-    {
-      "artist": "Yao",
-      "day": "2026-12-20",
-      "stage": "Boombox Stage"
+      "genres": [
+        "hardcore"
+      ]
     }
   ]
 }
