@@ -69,7 +69,8 @@ To use a different lineup: `?lineup=lineups/edc-thailand-2026-jan.json`. Only fi
   "sets": [
     { "artist": "Announced Artist", "day": "2026-12-19" }, // before set times are out: just artist + day (shown as "Set times TBA")
     {
-    "artist": "Artist Name",
+    "artist": "Artist Name",              // also the saved-list key (with day): don't change it once people have starred it
+    "displayName": "ARTIST NAME",         // optional; shown instead of `artist`, e.g. to fix spelling without losing stars
     "stage": "Main Stage",
     "start": "2026-12-19T17:00:00+07:00", // ISO 8601 with the festival's UTC offset
     "end":   "2026-12-19T18:30:00+07:00",
