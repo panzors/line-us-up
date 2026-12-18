@@ -599,8 +599,30 @@
     {
       "artist": "JWP.",
       "stage": "Bionic Jungle",
-      "start": "2026-12-18T16:00:00+07:00",
+      "start": "2026-12-18T15:30:00+07:00",
       "end": "2026-12-18T17:15:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Nghtshift",
+      "displayName": "NGHTSHIFT",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-18T15:30:00+07:00",
+      "end": "2026-12-18T17:05:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Ana Rova",
+      "stage": "Neon Garden",
+      "start": "2026-12-18T15:30:00+07:00",
+      "end": "2026-12-18T17:15:00+07:00",
+      "day": "2026-12-18"
+    },
+    {
+      "artist": "Guide",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-18T15:30:00+07:00",
+      "end": "2026-12-18T17:00:00+07:00",
       "day": "2026-12-18"
     },
     {
@@ -611,31 +633,10 @@
       "day": "2026-12-18"
     },
     {
-      "artist": "Nghtshift",
-      "stage": "Circuit Grounds",
-      "start": "2026-12-18T16:00:00+07:00",
-      "end": "2026-12-18T17:05:00+07:00",
-      "day": "2026-12-18"
-    },
-    {
       "artist": "Hanky",
       "stage": "Kinetic Field",
       "start": "2026-12-18T16:00:00+07:00",
       "end": "2026-12-18T17:09:00+07:00",
-      "day": "2026-12-18"
-    },
-    {
-      "artist": "Ana Rova",
-      "stage": "Neon Garden",
-      "start": "2026-12-18T16:00:00+07:00",
-      "end": "2026-12-18T17:15:00+07:00",
-      "day": "2026-12-18"
-    },
-    {
-      "artist": "Guide",
-      "stage": "Stereo Bloom",
-      "start": "2026-12-18T16:00:00+07:00",
-      "end": "2026-12-18T17:00:00+07:00",
       "day": "2026-12-18"
     },
     {
@@ -929,17 +930,6 @@
       "day": "2026-12-18"
     },
     {
-      "artist": "Charlotte de Witte",
-      "stage": "Kinetic Field",
-      "start": "2026-12-18T23:00:00+07:00",
-      "end": "2026-12-19T00:30:00+07:00",
-      "day": "2026-12-18",
-      "genres": [
-        "techno",
-        "acid techno"
-      ]
-    },
-    {
       "artist": "Vintage Culture",
       "stage": "Neon Garden",
       "start": "2026-12-18T23:00:00+07:00",
@@ -958,6 +948,17 @@
       "day": "2026-12-18",
       "genres": [
         "tech house"
+      ]
+    },
+    {
+      "artist": "Charlotte de Witte",
+      "stage": "Kinetic Field",
+      "start": "2026-12-18T23:02:00+07:00",
+      "end": "2026-12-19T00:32:00+07:00",
+      "day": "2026-12-18",
+      "genres": [
+        "techno",
+        "acid techno"
       ]
     },
     {
@@ -981,8 +982,29 @@
     {
       "artist": "Ekanan",
       "stage": "Bionic Jungle",
-      "start": "2026-12-19T16:00:00+07:00",
+      "start": "2026-12-19T15:30:00+07:00",
       "end": "2026-12-19T17:15:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Jaidee",
+      "stage": "Circuit Grounds",
+      "start": "2026-12-19T15:30:00+07:00",
+      "end": "2026-12-19T17:00:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Am Not Joy",
+      "stage": "Kinetic Field",
+      "start": "2026-12-19T15:30:00+07:00",
+      "end": "2026-12-19T17:15:00+07:00",
+      "day": "2026-12-19"
+    },
+    {
+      "artist": "Thanac",
+      "stage": "Stereo Bloom",
+      "start": "2026-12-19T15:30:00+07:00",
+      "end": "2026-12-19T17:00:00+07:00",
       "day": "2026-12-19"
     },
     {
@@ -994,32 +1016,11 @@
       "day": "2026-12-19"
     },
     {
-      "artist": "Jaidee",
-      "stage": "Circuit Grounds",
-      "start": "2026-12-19T16:00:00+07:00",
-      "end": "2026-12-19T17:00:00+07:00",
-      "day": "2026-12-19"
-    },
-    {
-      "artist": "Am Not Joy",
-      "stage": "Kinetic Field",
-      "start": "2026-12-19T16:00:00+07:00",
-      "end": "2026-12-19T17:15:00+07:00",
-      "day": "2026-12-19"
-    },
-    {
       "artist": "Noon",
       "displayName": "NOON",
       "stage": "Neon Garden",
       "start": "2026-12-19T16:00:00+07:00",
       "end": "2026-12-19T17:15:00+07:00",
-      "day": "2026-12-19"
-    },
-    {
-      "artist": "Thanac",
-      "stage": "Stereo Bloom",
-      "start": "2026-12-19T16:00:00+07:00",
-      "end": "2026-12-19T17:00:00+07:00",
       "day": "2026-12-19"
     },
     {
@@ -1243,7 +1244,7 @@
       "artist": "Rafael",
       "stage": "Bionic Jungle",
       "start": "2026-12-19T21:30:00+07:00",
-      "end": "2026-12-19T22:00:00+07:00",
+      "end": "2026-12-19T23:00:00+07:00",
       "day": "2026-12-19"
     },
     {
@@ -1329,8 +1330,8 @@
     {
       "artist": "Martin Garrix",
       "stage": "Kinetic Field",
-      "start": "2026-12-19T23:10:00+07:00",
-      "end": "2026-12-20T00:30:00+07:00",
+      "start": "2026-12-19T23:12:00+07:00",
+      "end": "2026-12-20T00:32:00+07:00",
       "day": "2026-12-19",
       "genres": [
         "edm",
@@ -1358,28 +1359,21 @@
     {
       "artist": "Oxyboy",
       "stage": "Bionic Jungle",
-      "start": "2026-12-20T16:00:00+07:00",
-      "end": "2026-12-20T17:15:00+07:00",
-      "day": "2026-12-20"
-    },
-    {
-      "artist": "Sweetheatt",
-      "stage": "Boombox Stage",
-      "start": "2026-12-20T16:00:00+07:00",
+      "start": "2026-12-20T15:30:00+07:00",
       "end": "2026-12-20T17:15:00+07:00",
       "day": "2026-12-20"
     },
     {
       "artist": "SundaySundae",
       "stage": "Circuit Grounds",
-      "start": "2026-12-20T16:00:00+07:00",
+      "start": "2026-12-20T15:30:00+07:00",
       "end": "2026-12-20T17:00:00+07:00",
       "day": "2026-12-20"
     },
     {
       "artist": "Bravery",
       "stage": "Kinetic Field",
-      "start": "2026-12-20T16:00:00+07:00",
+      "start": "2026-12-20T15:30:00+07:00",
       "end": "2026-12-20T17:10:00+07:00",
       "day": "2026-12-20"
     },
@@ -1387,13 +1381,20 @@
       "artist": "Mr. Sour B2B Sachi Moki",
       "displayName": "Mr. Sour B2B Sacha Muki",
       "stage": "Neon Garden",
-      "start": "2026-12-20T16:00:00+07:00",
+      "start": "2026-12-20T15:30:00+07:00",
       "end": "2026-12-20T17:15:00+07:00",
       "day": "2026-12-20"
     },
     {
       "artist": "Sihk",
       "stage": "Stereo Bloom",
+      "start": "2026-12-20T15:30:00+07:00",
+      "end": "2026-12-20T17:15:00+07:00",
+      "day": "2026-12-20"
+    },
+    {
+      "artist": "Sweetheatt",
+      "stage": "Boombox Stage",
       "start": "2026-12-20T16:00:00+07:00",
       "end": "2026-12-20T17:15:00+07:00",
       "day": "2026-12-20"
@@ -1627,6 +1628,7 @@
     },
     {
       "artist": "Green Velvet B2B Steve Angello",
+      "displayName": "Steve Angello",
       "stage": "Kinetic Field",
       "start": "2026-12-20T21:39:00+07:00",
       "end": "2026-12-20T23:09:00+07:00",
@@ -1700,8 +1702,8 @@
     {
       "artist": "DJ Snake",
       "stage": "Kinetic Field",
-      "start": "2026-12-20T23:15:00+07:00",
-      "end": "2026-12-21T00:30:00+07:00",
+      "start": "2026-12-20T23:17:00+07:00",
+      "end": "2026-12-21T00:32:00+07:00",
       "day": "2026-12-20",
       "genres": [
         "edm",
