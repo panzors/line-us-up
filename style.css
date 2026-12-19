@@ -247,3 +247,25 @@ button:hover, .button:hover, select:hover { border-color: var(--cyan); }
 #welcome, #howto { max-width: min(520px, calc(100vw - 32px)); padding: 20px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); color: var(--fg); }
 #welcome::backdrop, #howto::backdrop { background: rgb(0 0 0 / .6); }
 #welcome h2, #howto h2 { margin-top: 0; color: var(--yellow); }
+
+/* PARTY MODE map: a big button pinned to the bottom of the screen, opening the map full screen. */
+#map-open { position: fixed; left: 50%; bottom: max(12px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
+  padding: 12px 28px; border: 3px solid #000; border-radius: 999px; background: var(--lime); color: #000;
+  font-size: 22px; font-weight: 900; box-shadow: 0 0 0 3px var(--fg); }
+#map-open[hidden] { display: none; }
+.has-map { padding-bottom: 96px; } /* room so the button never covers the end of the timeline */
+#map { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: none;
+  background: #000; color: #fff; display: none; flex-direction: column; }
+#map[open] { display: flex; }
+#map::backdrop { background: #000; }
+.map-bar { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 2px solid var(--line); }
+#map-title { font-size: 20px; font-weight: 900; }
+#map-tabs { flex: 1; justify-content: center; }
+#map-tabs[hidden] { display: none; }
+#map-tabs button { font-size: 16px; font-weight: 800; color: #fff; }
+#map-tabs button[aria-pressed="true"] { background: var(--lime); color: #000; }
+.map-bar form { margin-left: auto; }
+#map-close { width: 48px; height: 48px; border: 3px solid #fff; border-radius: 50%; background: #000; color: #fff; font-size: 24px; font-weight: 900; }
+#map-note { margin: 0; padding: 8px 12px; font-size: 16px; color: #000; background: var(--yellow); }
+#map-view { flex: 1; overflow: auto; touch-action: pan-x pan-y pinch-zoom; } /* scroll around; pinch to zoom in */
+#map-img { display: block; width: 100%; height: auto; }

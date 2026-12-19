@@ -2,6 +2,12 @@
   "id": "edc-thailand-2026",
   "event": "EDC Thailand 2026 Jan",
   "notice": "Data scraped from various locations",
+  "maps": [
+    {
+      "title": "Festival",
+      "src": "maps/edc-thailand-2026-jan-experience.jpg"
+    }
+  ],
   "artists": {
     "Kaskade": {
       "facebook": "https://www.facebook.com/kaskade",
