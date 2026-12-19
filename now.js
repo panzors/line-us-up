@@ -162,8 +162,30 @@ function renderUntimed() {
       list.map(s => `<li style="--stage:${colour[stage] || 'var(--line)'}"><b class="grow">${star(s)}${esc(s.artist)}</b><span class="people">${who(s)}</span></li>`).join('') + '</ul>').join('');
 }
 
+// Festival map(s): lineup.maps = [{ title, src, note? }]. Only images in this site's maps/ folder, so a lineup file can't point anywhere else.
+function setupMaps(maps) {
+  maps = (Array.isArray(maps) ? maps : []).filter(m => typeof m?.src === 'string' && /^maps\/[\w.-]+\.(jpe?g|png|webp)$/i.test(m.src));
+  if (!maps.length) return;
+  const show = i => {
+    const m = maps[i];
+    $('map-img').src = m.src;
+    $('map-img').alt = `${lineup.event} ${m.title || 'map'}`;
+    $('map-note').hidden = !m.note;
+    $('map-note').textContent = m.note || '';
+    $('map-tabs').querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-pressed', i === j));
+  };
+  $('map-tabs').hidden = maps.length < 2;
+  $('map-tabs').innerHTML = maps.map((m, i) => `<button type="button" data-i="${i}">${esc(m.title || `Map ${i + 1}`)}</button>`).join('');
+  $('map-tabs').onclick = e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i); };
+  $('map-open').hidden = false;
+  document.body.classList.add('has-map');
+  $('map-open').onclick = () => { if (!$('map-img').getAttribute('src')) show(0); $('map').showModal(); };
+  $('map').onclick = e => { if (e.target === $('map')) $('map').close(); }; // tap outside the map closes it
+}
+
 lineup = await loadLineup();
 if (lineup) {
+  setupMaps(lineup.maps);
   state = loadState(lineup);
   colour = stageColours(lineup);
   console.log('[line-us-up] party mode state for', lineup.id, state);

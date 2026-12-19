@@ -63,6 +63,9 @@ To use a different lineup: `?lineup=lineups/edc-thailand-2026-jan.json`. Only fi
   "notice": "optional banner text",
   "dayStartsAt": "13:00",                 // optional; the timetable always starts by this time
   "dayEndsAt": "01:00",                   // optional; sets starting before this time (and party mode until then) count as the previous day; the timetable runs to it
+  "maps": [                               // optional; PARTY MODE shows a Map button that opens these full screen (images in maps/ only)
+    { "title": "Festival", "src": "maps/festival.jpg", "note": "optional banner, e.g. 'last year's layout'" }
+  ],
   "artists": {                            // optional; Spotify/SoundCloud buttons use these instead of a search
     "Artist Name": { "spotify": "https://open.spotify.com/artist/…", "soundcloud": "https://soundcloud.com/…" }
   },

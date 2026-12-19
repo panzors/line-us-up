@@ -20,6 +20,17 @@
     <h2 id="full-title">Timeline</h2>
     <div id="timeline"></div>
   </section>
+  <!-- Festival map(s) from the lineup's "maps": a button pinned to the bottom of the screen opens them full screen. -->
+  <button id="map-open" type="button" hidden>🗺️ Map</button>
+  <dialog id="map" aria-labelledby="map-title">
+    <div class="map-bar">
+      <span id="map-title">Map</span>
+      <nav id="map-tabs" class="seg" aria-label="Maps"></nav>
+      <form method="dialog"><button id="map-close" aria-label="Close map">✕</button></form>
+    </div>
+    <p id="map-note" hidden></p>
+    <div id="map-view"><img id="map-img" alt=""></div>
+  </dialog>
   <script type="module" src="now.js"></script>
 </body>
 </html>

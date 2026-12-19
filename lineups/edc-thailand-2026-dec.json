@@ -3,6 +3,12 @@
   "event": "EDC Thailand 2026 Dec",
   "notice": "Set times from thailand.edc.com/en/set-times",
   "dayEndsAt": "01:00",
+  "maps": [
+    {
+      "title": "Festival",
+      "src": "maps/edc-thailand-2026-dec-festival.jpg"
+    }
+  ],
   "artists": {
     "Kaskade": {
       "facebook": "https://www.facebook.com/kaskade",
