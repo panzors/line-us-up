@@ -3,9 +3,9 @@
 const CACHE = 'line-us-up-v1';
 const FILES = [
   './', 'index.html', 'now.html', 'print.html', 'app.js', 'now.js', 'print.js', 'lib.js', 'shared.js', 'spotify.js',
-  'style.css', 'theme-tomorrowland.css', 'favicon.svg',
-  'lineups/edc-thailand-2026-dec.json', 'lineups/edc-thailand-2026-jan.json', 'lineups/tomorrowland-thailand-2026.json',
-  'maps/edc-thailand-2026-dec-festival.jpg', 'maps/edc-thailand-2026-jan-experience.jpg',
+  'style.css', 'favicon.svg',
+  'lineups/edc-thailand-2026-dec.json',
+  'maps/edc-thailand-2026-dec-festival.jpg',
   'https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css',
   'https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js',
 ];

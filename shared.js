@@ -3,7 +3,9 @@ import { withKeys, pickColour } from './lib.js';
 
 // Pick a lineup with ?lineup=lineups/<file>.json. Only these files are allowed, so a shared link can't make the site
 // show someone else's JSON (fake event name or notice) under this domain. First one is the default.
-const LINEUPS = ['lineups/edc-thailand-2026-dec.json', 'lineups/edc-thailand-2026-jan.json', 'lineups/tomorrowland-thailand-2026.json'];
+// Archived lineups stay in lineups/ but aren't listed here, so no link or ?lineup= can open them:
+// 'lineups/edc-thailand-2026-jan.json', 'lineups/tomorrowland-thailand-2026.json'. Add one back here to make it reachable again.
+const LINEUPS = ['lineups/edc-thailand-2026-dec.json'];
 const requested = new URLSearchParams(location.search).get('lineup');
 export const LINEUP_URL = LINEUPS.includes(requested) ? requested : LINEUPS[0];
 // Per-lineup palette overrides, loaded after style.css. Pages without style.css (print) stay plain.

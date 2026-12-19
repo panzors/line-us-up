@@ -53,7 +53,7 @@ On GitHub Pages: Settings → Pages → deploy from the `main` branch root.
 **PARTY MODE** (`now.html`): at the festival, shows what you're watching now, where to head next (with a countdown) and the rest of your picks, using your phone's clock.
 Test it with a frozen clock: `now.html?now=2026-12-19T18:00` (festival time; add `Z` or `+07:00` for an explicit zone). Anything that isn't a single datetime is ignored.
 
-To use a different lineup: `?lineup=lineups/edc-thailand-2026-jan.json`. Only files listed in `LINEUPS` in `shared.js` are accepted (anything else falls back to the default), so add new lineup files there.
+To use a different lineup: `?lineup=lineups/<file>.json`. Only files listed in `LINEUPS` in `shared.js` are accepted (anything else falls back to the default), so add new lineup files there (and to `FILES` in `sw.js` for offline use). Only the December lineup is listed right now.
 
 ## Lineup schema (`lineups/*.json`)
 ```json
@@ -87,8 +87,8 @@ The app refuses to load a lineup where the same artist is listed twice on one da
 Changing an artist's name or day changes its key, so people's saved picks for it are lost.
 Artists without times can be starred but don't clash, aren't exported to the calendar and don't show in PARTY MODE.
 
-`lineups/edc-thailand-2026-dec.json` (default) lists the December artists by day, no set times yet.
-`lineups/edc-thailand-2026-jan.json` holds set times scraped various locations (`?lineup=lineups/edc-thailand-2026-jan.json`).
+`lineups/edc-thailand-2026-dec.json` (default, and the only one the site opens) has the December set times.
+Archived, kept in the repo but not linked or reachable from the site: `lineups/edc-thailand-2026-jan.json` (EDC Thailand Jan 2026 set times) and `lineups/tomorrowland-thailand-2026.json` (Tomorrowland Thailand 2026, with `theme-tomorrowland.css`). To bring one back, add it to `LINEUPS` in `shared.js`.
 
 ## Personal list schema (what Export JSON writes)
 ```json
